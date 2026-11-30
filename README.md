@@ -47,7 +47,10 @@ Computer Engineering student at **FIAP** (2023–2027), with a foundation from S
 <div align="center">
 <table>
   <tr>
-    <td><a href="https://github.com/pcnasc/vinculum"><img src="assets/card-vinculum.svg" alt="Vinculum" width="100%" /></a></td>
+    <td colspan="3"><img src="assets/card-jd-fixit.svg" alt="JD Fixit, 1st place" width="49%" /> <a href="https://github.com/Macorfilho/festo-digital-twin"><img src="assets/card-festo-digital-twin.svg" alt="Festo Digital Twin, 2nd place" width="49%" /></a></td>
+  </tr>
+  <tr>
+    <td><img src="assets/card-vinculum.svg" alt="Vinculum" width="100%" /></td>
     <td><a href="https://portfolio.pedroeng-nascimento.workers.dev"><img src="assets/card-Portfolio.svg" alt="Portfolio" width="100%" /></a></td>
     <td><a href="https://github.com/pcnasc/agent-guard-proxy"><img src="assets/card-agent-guard-proxy.svg" alt="agent-guard-proxy" width="100%" /></a></td>
   </tr>
