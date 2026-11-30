@@ -1,80 +1,93 @@
-# Pedro Nascimento
+<div align="center">
 
-**Software Engineer · High-Concurrency Systems & Edge AI**
+<img src="assets/header.svg" alt="Pedro Nascimento — software engineer: high-concurrency systems and edge AI" width="100%" />
 
-<div align="left">
-  <a href="https://linkedin.com/in/pedrocnasc" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Pedr0cnasc-black?style=flat-square&logo=linkedin&color=0A66C2" alt="LinkedIn" />
-  </a>
-  <a href="mailto:pedroeng.nascimento@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-pedroeng.nascimento-%23EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/pcnasc" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-pcnasc-black?style=flat-square&logo=github&color=black" alt="GitHub" />
-  </a>
-  <a href="https://pedronascimento.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-pedronascimento.dev-%2307090C?style=flat-square&logo=next.js&color=black" alt="Portfolio" />
-  </a>
+<br/>
+
+<a href="https://pedronascimento.dev"><img src="https://img.shields.io/badge/portfolio-pedronascimento.dev-0b1226?style=for-the-badge&logo=nextdotjs&logoColor=22d3ee&labelColor=0b1226&color=22d3ee" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/pedrocnasc"><img src="https://img.shields.io/badge/linkedin-pedrocnasc-0b1226?style=for-the-badge&logo=linkedin&logoColor=a78bfa&labelColor=0b1226&color=a78bfa" alt="LinkedIn" /></a>
+<a href="mailto:pedroeng.nascimento@gmail.com"><img src="https://img.shields.io/badge/email-say%20hello-0b1226?style=for-the-badge&logo=gmail&logoColor=34d399&labelColor=0b1226&color=34d399" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="assets/terminal.svg" alt="Terminal: whoami, cat now.txt, ls ./interests" width="100%" />
+
 </div>
 
----
+<br/>
 
-## Background
+## ⚡ What I do
 
-Computer Engineering student at FIAP (2023–2027) with a foundation from SENAI's IT Technician program. Currently building high-concurrency, low-latency acquiring services at **SumUp** — handling nationwide transaction throughput and interfacing directly with card schemes (Visa, Mastercard, Cielo) via RS2 protocols. Past experience includes enterprise systems at GOL Linhas Aéreas and multiple competition wins in innovation marathons spanning generative AI, computer vision, and industrial robotics.
+I build the parts of software where **precision under pressure is non-negotiable**.
+At **SumUp** I work on high-concurrency, low-latency acquiring services: nationwide transaction throughput, talking to card schemes (Visa, Mastercard, Cielo) over RS2 protocols.
+Outside of work I'm drawn to **edge AI, embedded firmware and digital twins**, which is where the competition wins below came from.
 
-Professional interests converge on financial infrastructure, health tech, deterministic software architectures, and any domain where precision under pressure is non-negotiable.
+Computer Engineering student at **FIAP** (2023–2027), with a foundation from SENAI's IT Technician program and past enterprise work at **GOL Linhas Aéreas**.
 
----
+<div align="center">
 
-## Stack
+<img src="assets/pipeline.svg" alt="Animated diagram: a card payment travels from terminal to acquirer, card schemes and issuer, and the approval travels back" width="100%" />
 
-| Category | Technologies |
-|---|---|
-| **Languages** | Go · Elixir · Erlang · Python · TypeScript · Java · C |
-| **Concurrency & Streaming** | Apache Kafka · High-Throughput Routing · RabbitMQ · Redis Streams |
-| **Infrastructure** | PostgreSQL · SQLite · MongoDB · Snowflake · AWS SQS · Docker |
-| **Intelligence** | ChromaDB RAG · Ollama (local LLMs) · Pydantic Validation · YOLO CV |
-| **Protocols & Hardware** | RS2 / Payment Protocols · J1939 CAN Bus · ESP32 Firmware · WebSockets |
-| **Observability** | Grafana · Elastic (ELK) · Schema Registry |
+</div>
 
----
+<br/>
 
-## Education
+## 🧰 Toolbox
 
-### Faculdade de Informática e Administração Paulista (FIAP)
-**B.Sc. Computer Engineering** · 2023 – 2027 · São Paulo, BR
+<div align="center">
 
-### Centro Técnico de Educação Profissional SENAI
-**IT Technician** · 2020 – 2022
+<img src="assets/stack.svg" alt="Scrolling technology stack: Go, Elixir, Erlang, Python, TypeScript, Kafka, PostgreSQL, Docker, ChromaDB, Ollama, ESP32 and more" width="100%" />
 
----
+</div>
 
-## Certifications
+<br/>
 
-- **Google Cloud Foundations** — SENAI / GCP · 2023
-- **GCP Foundational Infrastructure** — Certification
-- **GCP Networks & Security** — Certification  
-- **GCP ML/AI Tasks** — Certification
-- IA e Inteligência Computacional - FIAP
+## 🚀 Things I've built
 
----
+<div align="center">
+<table>
+  <tr>
+    <td><a href="https://github.com/pcnasc/vinculum"><img src="assets/card-vinculum.svg" alt="Vinculum" width="100%" /></a></td>
+    <td><a href="https://github.com/pcnasc/bulco"><img src="assets/card-bulco.svg" alt="Bulco" width="100%" /></a></td>
+    <td><a href="https://github.com/pcnasc/agent-guard-proxy"><img src="assets/card-agent-guard-proxy.svg" alt="agent-guard-proxy" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/pcnasc/panoramic-dental-data"><img src="assets/card-panoramic-dental-data.svg" alt="Panoramic Dental Data" width="100%" /></a></td>
+    <td><a href="https://github.com/pcnasc/PneumaticSim"><img src="assets/card-PneumaticSim.svg" alt="PneumaticSim" width="100%" /></a></td>
+    <td><a href="https://github.com/pcnasc/incubadora-fiap"><img src="assets/card-incubadora-fiap.svg" alt="Incubadora" width="100%" /></a></td>
+  </tr>
+</table>
+</div>
 
-## Competition Results
+<br/>
 
-| Event | Result | Year |
-|---|---|---|
-| Festo Digital Twin Challenge | 🥈 2nd Place (Team NewByte) | 2025 |
-| SPI + ABDI Gen AI Challenge | 🥇 1st Place (Team NewByte) | 2024 |
-| Google Cloud GenAI & FIAP Hackathon | 🥉 3rd Place | 2024 |
-| Raízen Innovation Challenge | Participante | 2023 |
+## 🏆 Podium
 
----
+| | Event | Result | Year |
+|:-:|---|---|:-:|
+| 🥈 | **Festo Digital Twin Challenge** | 2nd place · Team NewByte | 2025 |
+| 🥇 | **SPI + ABDI Gen AI Challenge** | 1st place · Team NewByte | 2024 |
+| 🥉 | **Google Cloud GenAI & FIAP Hackathon** | 3rd place | 2024 |
+| 🎯 | **Raízen Innovation Challenge** | Participant | 2023 |
 
-## Activity
+<br/>
 
-<img src="https://raw.githubusercontent.com/pcnasc/pcnasc/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%" />
+<details>
+<summary><b>🎓 Education &amp; certifications</b></summary>
 
----
+<br/>
 
-*Last updated automatically via GitHub Actions.*
+**Faculdade de Informática e Administração Paulista (FIAP)** · B.Sc. Computer Engineering · 2023–2027 · São Paulo, BR
+**SENAI** · IT Technician · 2020–2022
+
+- Google Cloud Foundations (SENAI / GCP) · 2023
+- GCP Foundational Infrastructure
+- GCP Networks & Security
+- GCP ML/AI Tasks
+- IA e Inteligência Computacional · FIAP
+
+</details>
+
+<br/>
+
+<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%" />

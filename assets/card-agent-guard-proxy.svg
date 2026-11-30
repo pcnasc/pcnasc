@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="214" viewBox="0 0 400 214" role="img" aria-label="agent-guard-proxy: A reference monitor for AI agent tool calls. One chokepoint, every decision logged. Currently in design phase.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080c17"/><stop offset="1" stop-color="#0f1830"/></linearGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#34d399" stop-opacity="0"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="400" height="214" rx="18"/></clipPath>
+  <radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#34d399" stop-opacity=".35"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .t{font:700 22px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f1f5ff;letter-spacing:-.3px}
+  .d{font:400 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#9fb0d2}
+  .tg{font:600 11.5px 'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#34d399}
+  .k{font:600 11px 'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#34d399;letter-spacing:2px;opacity:.9}
+</style>
+<g clip-path="url(#c)">
+  <rect width="400" height="214" fill="url(#bg)"/>
+  <circle r="120" fill="url(#g)"><animate attributeName="cx" values="360;300;360" dur="7s" repeatCount="indefinite"/><animate attributeName="cy" values="20;70;20" dur="9s" repeatCount="indefinite"/></circle>
+  <rect x="-400" y="0" width="400" height="3" fill="url(#bar)"><animate attributeName="x" from="-400" to="400" dur="4.5s" repeatCount="indefinite"/></rect>
+  <text class="k" x="28" y="36">PROJECT</text>
+  <text class="t" x="28" y="64">agent-guard-proxy</text>
+  <text x="28" y="86" class="d">A reference monitor for AI agent tool calls.</text><text x="28" y="107" class="d">One chokepoint, every decision logged.</text><text x="28" y="128" class="d">Currently in design phase.</text>
+  <g transform="translate(28.0,170)"><rect width="37.2" height="26" rx="13" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".4"/><text x="18.6" y="17.5" text-anchor="middle" class="tg">Go</text></g><g transform="translate(73.2,170)"><rect width="98.0" height="26" rx="13" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".4"/><text x="49.0" y="17.5" text-anchor="middle" class="tg">PostgreSQL</text></g><g transform="translate(179.2,170)"><rect width="82.8" height="26" rx="13" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".4"/><text x="41.4" y="17.5" text-anchor="middle" class="tg">security</text></g>
+</g>
+<rect x=".5" y=".5" width="399" height="213" rx="18" fill="none" stroke="#34d399" stroke-opacity=".35"/>
+</svg>

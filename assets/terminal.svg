@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="900" height="350" viewBox="0 0 900 350" role="img" aria-label="Terminal session introducing Pedro Nascimento">
+<defs>
+  <linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1e"/><stop offset="1" stop-color="#0e1730"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/>
+    <animate attributeName="x1" values="-1;0" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1" dur="6s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<style>
+  .pr{fill:#34d399;font-weight:700}
+  .cmd{font:500 14px 'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#e6edf8}
+  .out{font:400 14px 'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#8fa3c7}
+  .ttl{font:500 12px 'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#6b7da3}
+  @keyframes w0{0%,2.778%{width:0;animation-timing-function:steps(8,end)}5.000%,100%{width:71.6px}}
+.c0{animation:w0 18.0s infinite}
+@keyframes m0{0%,2.778%{opacity:0;transform:translateX(0);animation-timing-function:steps(8,end)}2.788%{opacity:1;transform:translateX(0)}5.000%{opacity:1;transform:translateX(67.6px)}8.333%,100%{opacity:0;transform:translateX(67.6px)}}
+@keyframes w1{0%,8.333%{width:0;animation-timing-function:steps(47,end)}13.033%,100%{width:401.1px}}
+.c1{animation:w1 18.0s infinite}
+@keyframes m1{0%,8.333%{opacity:0;transform:translateX(0);animation-timing-function:steps(47,end)}8.343%{opacity:1;transform:translateX(0)}13.033%{opacity:1;transform:translateX(397.1px)}15.556%,100%{opacity:0;transform:translateX(397.1px)}}
+@keyframes w2{0%,15.556%{width:0;animation-timing-function:steps(13,end)}19.167%,100%{width:113.8px}}
+.c2{animation:w2 18.0s infinite}
+@keyframes m2{0%,15.556%{opacity:0;transform:translateX(0);animation-timing-function:steps(13,end)}15.566%{opacity:1;transform:translateX(0)}19.167%{opacity:1;transform:translateX(109.8px)}21.667%,100%{opacity:0;transform:translateX(109.8px)}}
+@keyframes w3{0%,21.667%{width:0;animation-timing-function:steps(45,end)}26.167%,100%{width:384.2px}}
+.c3{animation:w3 18.0s infinite}
+@keyframes m3{0%,21.667%{opacity:0;transform:translateX(0);animation-timing-function:steps(45,end)}21.677%{opacity:1;transform:translateX(0)}26.167%{opacity:1;transform:translateX(380.2px)}27.222%,100%{opacity:0;transform:translateX(380.2px)}}
+@keyframes w4{0%,27.222%{width:0;animation-timing-function:steps(47,end)}31.922%,100%{width:401.1px}}
+.c4{animation:w4 18.0s infinite}
+@keyframes m4{0%,27.222%{opacity:0;transform:translateX(0);animation-timing-function:steps(47,end)}27.232%{opacity:1;transform:translateX(0)}31.922%{opacity:1;transform:translateX(397.1px)}32.778%,100%{opacity:0;transform:translateX(397.1px)}}
+@keyframes w5{0%,32.778%{width:0;animation-timing-function:steps(40,end)}36.778%,100%{width:342.0px}}
+.c5{animation:w5 18.0s infinite}
+@keyframes m5{0%,32.778%{opacity:0;transform:translateX(0);animation-timing-function:steps(40,end)}32.788%{opacity:1;transform:translateX(0)}36.778%{opacity:1;transform:translateX(338.0px)}40.556%,100%{opacity:0;transform:translateX(338.0px)}}
+@keyframes w6{0%,40.556%{width:0;animation-timing-function:steps(16,end)}45.000%,100%{width:139.2px}}
+.c6{animation:w6 18.0s infinite}
+@keyframes m6{0%,40.556%{opacity:0;transform:translateX(0);animation-timing-function:steps(16,end)}40.566%{opacity:1;transform:translateX(0)}45.000%{opacity:1;transform:translateX(135.2px)}47.222%,100%{opacity:0;transform:translateX(135.2px)}}
+@keyframes w7{0%,47.222%{width:0;animation-timing-function:steps(56,end)}52.822%,100%{width:477.2px}}
+.c7{animation:w7 18.0s infinite}
+@keyframes m7{0%,47.222%{opacity:0;transform:translateX(0);animation-timing-function:steps(56,end)}47.232%{opacity:1;transform:translateX(0)}52.822%{opacity:1;transform:translateX(473.2px)}57.222%,100%{opacity:0;transform:translateX(473.2px)}}
+@keyframes w8{0%,57.222%{width:0;animation-timing-function:steps(32,end)}66.111%,100%{width:274.4px}}
+.c8{animation:w8 18.0s infinite}
+@keyframes m8{0%,57.222%{opacity:0;transform:translateX(0);animation-timing-function:steps(32,end)}57.232%{opacity:1;transform:translateX(0)}66.111%{opacity:1;transform:translateX(270.4px)}66.111%,100%{opacity:0;transform:translateX(270.4px)}}
+@keyframes w9{0%,66.111%{width:0;animation-timing-function:steps(14,end)}67.511%,100%{width:122.3px}}
+.c9{animation:w9 18.0s infinite}
+@keyframes m9{0%,66.111%{opacity:0;transform:translateX(0);animation-timing-function:steps(14,end)}66.121%{opacity:1;transform:translateX(0)}67.511%{opacity:1;transform:translateX(118.3px)}71.111%,100%{opacity:0;transform:translateX(118.3px)}}
+@keyframes w10{0%,71.111%{width:0;animation-timing-function:steps(2,end)}71.667%,100%{width:20.9px}}
+.c10{animation:w10 18.0s infinite}
+@keyframes cur10{0%,71.111%{opacity:0}71.121%,100%{opacity:1}}
+@keyframes bl{0%,49%{fill-opacity:1}50%,100%{fill-opacity:0}}
+
+</style>
+<rect x="1" y="1" width="898" height="348" rx="14" fill="url(#tb)" stroke="url(#edge)" stroke-width="1.5"/>
+<path d="M1 44 H899" stroke="#ffffff" stroke-opacity=".07"/>
+<circle cx="26" cy="23" r="6.5" fill="#ff5f57"/><circle cx="48" cy="23" r="6.5" fill="#febc2e"/><circle cx="70" cy="23" r="6.5" fill="#28c840"/>
+<text class="ttl" x="450.0" y="27" text-anchor="middle">pedro@sao-paulo — zsh — 96×29</text>
+<clipPath id="k0"><rect class="c0" x="34.0" y="66" height="24" width="0"/></clipPath>
+<text x="34.0" y="82" class="cmd" clip-path="url(#k0)"><tspan class="pr">$ </tspan>whoami</text>
+<clipPath id="k1"><rect class="c1" x="34.0" y="90" height="24" width="0"/></clipPath>
+<text x="34.0" y="106" class="out" clip-path="url(#k1)">pedro nascimento — software engineer, São Paulo</text>
+<clipPath id="k2"><rect class="c2" x="34.0" y="114" height="24" width="0"/></clipPath>
+<text x="34.0" y="130" class="cmd" clip-path="url(#k2)"><tspan class="pr">$ </tspan>cat now.txt</text>
+<clipPath id="k3"><rect class="c3" x="34.0" y="138" height="24" width="0"/></clipPath>
+<text x="34.0" y="154" class="out" clip-path="url(#k3)">→ high-concurrency acquiring services @ SumUp</text>
+<clipPath id="k4"><rect class="c4" x="34.0" y="162" height="24" width="0"/></clipPath>
+<text x="34.0" y="178" class="out" clip-path="url(#k4)">→ B.Sc. Computer Engineering @ FIAP (2023–2027)</text>
+<clipPath id="k5"><rect class="c5" x="34.0" y="186" height="24" width="0"/></clipPath>
+<text x="34.0" y="202" class="out" clip-path="url(#k5)">→ edge AI, ESP32 firmware, digital twins</text>
+<clipPath id="k6"><rect class="c6" x="34.0" y="210" height="24" width="0"/></clipPath>
+<text x="34.0" y="226" class="cmd" clip-path="url(#k6)"><tspan class="pr">$ </tspan>ls ./interests</text>
+<clipPath id="k7"><rect class="c7" x="34.0" y="234" height="24" width="0"/></clipPath>
+<text x="34.0" y="250" class="out" clip-path="url(#k7)">fintech/  health-tech/  deterministic-systems/  edge-ai/</text>
+<clipPath id="k8"><rect class="c8" x="34.0" y="258" height="24" width="0"/></clipPath>
+<text x="34.0" y="274" class="cmd" clip-path="url(#k8)"><tspan class="pr">$ </tspan>echo $PRECISION_UNDER_PRESSURE</text>
+<clipPath id="k9"><rect class="c9" x="34.0" y="282" height="24" width="0"/></clipPath>
+<text x="34.0" y="298" class="out" clip-path="url(#k9)">non-negotiable</text>
+<clipPath id="k10"><rect class="c10" x="34.0" y="306" height="24" width="0"/></clipPath>
+<text x="34.0" y="322" class="cmd" clip-path="url(#k10)"><tspan class="pr">$ </tspan></text>
+
+<rect x="34.0" y="68" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m0 18.0s infinite"/>
+<rect x="34.0" y="92" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m1 18.0s infinite"/>
+<rect x="34.0" y="116" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m2 18.0s infinite"/>
+<rect x="34.0" y="140" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m3 18.0s infinite"/>
+<rect x="34.0" y="164" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m4 18.0s infinite"/>
+<rect x="34.0" y="188" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m5 18.0s infinite"/>
+<rect x="34.0" y="212" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m6 18.0s infinite"/>
+<rect x="34.0" y="236" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m7 18.0s infinite"/>
+<rect x="34.0" y="260" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m8 18.0s infinite"/>
+<rect x="34.0" y="284" width="8.5" height="18" fill="#22d3ee" fill-opacity=".9" style="animation:m9 18.0s infinite"/>
+<g style="animation:cur10 18.0s infinite"><rect x="34.0" y="308" width="8.5" height="18" fill="#22d3ee" style="animation:bl 1s steps(1) infinite"/></g>
+
+</svg>

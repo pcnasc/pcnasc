@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Footer: thanks for stopping by">
+<style>.f{font:500 15px 'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#c9d6f2;letter-spacing:1px}.s{font:600 15px 'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#22d3ee}
+.fl{animation:fl 3s ease-in-out infinite;transform-origin:600px 52px}@keyframes fl{0%,100%{opacity:.55;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}</style>
+<defs><linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1226" stop-opacity="0"/><stop offset="1" stop-color="#0b1226"/></linearGradient></defs>
+<rect width="1200" height="170" fill="url(#fb)"/>
+<path d="M-600 112 Q-450 90 -300 112 Q-150 134 0 112 Q150 90 300 112 Q450 134 600 112 Q750 90 900 112 Q1050 134 1200 112 Q1350 90 1500 112 Q1650 134 1800 112 V170 H-600 Z" fill="#22d3ee" fill-opacity="0.18"><animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="14s" repeatCount="indefinite"/></path>
+<path d="M-600 122 Q-450 104 -300 122 Q-150 140 0 122 Q150 104 300 122 Q450 140 600 122 Q750 104 900 122 Q1050 140 1200 122 Q1350 104 1500 122 Q1650 140 1800 122 V170 H-600 Z" fill="#a78bfa" fill-opacity="0.22"><animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="10s" repeatCount="indefinite"/></path>
+<path d="M-600 134 Q-450 120 -300 134 Q-150 148 0 134 Q150 120 300 134 Q450 148 600 134 Q750 120 900 134 Q1050 148 1200 134 Q1350 120 1500 134 Q1650 148 1800 134 V170 H-600 Z" fill="#6366f1" fill-opacity="0.3"><animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="7s" repeatCount="indefinite"/></path>
+
+<text class="s fl" x="600" y="58" text-anchor="middle">✦</text>
+<text class="f" x="600" y="86" text-anchor="middle">thanks for stopping by · let's build something precise</text>
+</svg>
