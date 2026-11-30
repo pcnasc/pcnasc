@@ -4,6 +4,7 @@
 
 <br/>
 
+<a href="https://portfolio.pedroeng-nascimento.workers.dev"><img src="https://img.shields.io/badge/portfolio-view%20my%20work-0b1226?style=for-the-badge&logo=cloudflare&logoColor=22d3ee&labelColor=0b1226&color=22d3ee" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/pedrocnasc"><img src="https://img.shields.io/badge/linkedin-pedrocnasc-0b1226?style=for-the-badge&logo=linkedin&logoColor=a78bfa&labelColor=0b1226&color=a78bfa" alt="LinkedIn" /></a>
 <a href="mailto:pedroeng.nascimento@gmail.com"><img src="https://img.shields.io/badge/email-say%20hello-0b1226?style=for-the-badge&logo=gmail&logoColor=34d399&labelColor=0b1226&color=34d399" alt="Email" /></a>
 
@@ -47,7 +48,7 @@ Computer Engineering student at **FIAP** (2023–2027), with a foundation from S
 <table>
   <tr>
     <td><a href="https://github.com/pcnasc/vinculum"><img src="assets/card-vinculum.svg" alt="Vinculum" width="100%" /></a></td>
-    <td><a href="https://github.com/pcnasc/Portfolio"><img src="assets/card-Portfolio.svg" alt="Portfolio" width="100%" /></a></td>
+    <td><a href="https://portfolio.pedroeng-nascimento.workers.dev"><img src="assets/card-Portfolio.svg" alt="Portfolio" width="100%" /></a></td>
     <td><a href="https://github.com/pcnasc/agent-guard-proxy"><img src="assets/card-agent-guard-proxy.svg" alt="agent-guard-proxy" width="100%" /></a></td>
   </tr>
   <tr>
