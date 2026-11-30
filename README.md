@@ -48,7 +48,7 @@ Computer Engineering student at **FIAP** (2023–2027), with a foundation from S
 <table>
   <tr>
     <td><a href="https://github.com/pcnasc/vinculum"><img src="assets/card-vinculum.svg" alt="Vinculum" width="100%" /></a></td>
-    <td><a href="https://github.com/pcnasc/bulco"><img src="assets/card-bulco.svg" alt="Bulco" width="100%" /></a></td>
+    <td><a href="https://pedronascimento.dev"><img src="assets/card-Portfolio.svg" alt="Portfolio" width="100%" /></a></td>
     <td><a href="https://github.com/pcnasc/agent-guard-proxy"><img src="assets/card-agent-guard-proxy.svg" alt="agent-guard-proxy" width="100%" /></a></td>
   </tr>
   <tr>
